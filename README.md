@@ -4,14 +4,18 @@
 
 ### Реализованные сценарии
 
-Созданы юнит-тесты, покрывающие классы `Bun`, `Burger`, `Ingredient`, `Database`
+Созданы юнит-тесты, покрывающие классы `Bun`, `Burger`, `Ingredient`, `Database`.
 
-Процент покрытия 100% (отчет: `htmlcov/index.html`)
+В тестах используются:
+- моки (`unittest.mock`) для изоляции зависимостей класса `Burger`
+- параметризация (`pytest.mark.parametrize`) для проверки разных наборов данных
+
+Процент покрытия не ниже 70% (отчёт: `htmlcov/index.html`).
 
 ### Структура проекта
 
-- `praktikum` - пакет, содержащий код программы
-- `tests` - пакет, содержащий тесты, разделенные по классам. Например, `bun_test.py`, `burger_test.py` и т.д.
+- `praktikum` — пакет с кодом программы
+- `tests` — пакет с тестами, разделёнными по классам: `bun_test.py`, `burger_test.py`, `ingredient_test.py`, `database_test.py`
 
 ### Запуск автотестов
 
@@ -19,6 +23,6 @@
 
 > `$ pip install -r requirements.txt`
 
-**Запуск автотестов и создание HTML-отчета о покрытии**
+**Запуск автотестов и создание HTML-отчёта о покрытии**
 
->  `$ pytest --cov=praktikum --cov-report=html`
+> `$ pytest --cov=praktikum --cov-report=html`
